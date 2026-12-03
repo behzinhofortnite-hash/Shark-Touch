@@ -1,0 +1,22 @@
+SHARKTOUCH - PROJETO INICIAL
+
+Este ZIP contém o código-fonte Android, não um APK pronto para instalar.
+
+O que já está preparado:
+- Tela inicial com instruções.
+- Serviço de acessibilidade Android.
+- Quatro setas flutuantes.
+- Toque nas setas para executar gestos de deslizar.
+- Workflow do GitHub Actions para compilar o APK.
+
+COMO FUNCIONA
+1. Abra o app SharkTouch no Android.
+2. Toque em "Ativar controles do SharkTouch".
+3. Nas configurações de Acessibilidade, ative "SharkTouch - Controles de deslize".
+4. O Android exibirá um aviso de confirmação; leia e confirme se deseja ativar.
+5. As setas aparecerão flutuando na tela. Toque em uma seta para deslizar na direção indicada.
+
+IMPORTANTE
+- O serviço usa a permissão de acessibilidade para executar gestos. Ative somente porque você deseja usar essa função.
+- Esta é uma primeira versão de desenvolvimento. A posição das setas e a área do gesto poderão ser ajustadas depois de testar no aparelho.
+- Para gerar o APK pelo GitHub: envie a pasta completa para um repositório, abra a aba Actions e execute "Build SharkTouch APK" (ou aguarde o build automático após enviar para main). Baixe o artefato SharkTouch-debug.
